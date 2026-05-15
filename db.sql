@@ -1,0 +1,10 @@
+DROP DATABASE IF EXISTS dbn;
+CREATE DATABASE dbn;
+USE dbn;
+
+CREATE TABLE users (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    name VARCHAR(225),
+    email VARCHAR(225),
+    password VARCHAR(225)
+);
